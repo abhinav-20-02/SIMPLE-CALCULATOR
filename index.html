@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>Title</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+
+        <!-- Bootstrap CSS v5.2.1 -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+            crossorigin="anonymous"
+        />
+         <script
+            src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+            crossorigin="anonymous"
+        ></script>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+            integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+            crossorigin="anonymous"
+        ></script>
+        <script src="./script.js"></script>
+    </head>
+
+    <body>
+        <div class="d-flex justify-content-center align-items-center" style="height:100vh;">
+        <div class="text-dark w-50 shadow-lg border border-3">
+        <h1 class="text-center text-dark fw-bold">SIMPLE CALCULATOR</h1>
+        <div class="w-100 p-3">
+            <input type="text" class="form-control border border-2 shadow  border-primary" id="inp" placeholder="0"   style="text-align:right; direction:ltr;" readonly>
+        </div>
+       
+       <div>
+         <table class="table table-borderless ">
+       <thead>
+         <tr>
+            <td colspan="2"><input type="button" value="AC" colspan="2" class="btn btn-danger w-100 text-dark fw-bold fs-2" onclick="allClear()"></td>
+            <td colspan="2"><input type="button" value="⌫" colspan="2" class="btn btn-warning w-100 text-dark fw-bold fs-2" onclick="backSpace()" ></td>
+            
+        </tr>
+        <tr>
+            <td ><input type="button" value="7" class="btn btn-primary w-100" onclick="setExpression(event)"></td>
+            <td><input type="button" value="8" class="btn btn-primary w-100" onclick="setExpression(event)"></td>
+            <td><input type="button" value="9" class="btn btn-primary w-100" onclick="setExpression(event)"></td>
+            <td><input type="button" value="/" class="btn btn-info w-100"  onclick="setExpression(event)"></td>
+
+        </tr>
+        <tr>
+            <td><input type="button" value="4" class="btn btn-primary w-100" onclick="setExpression(event)"></td>
+            <td><input type="button" value="5" class="btn btn-primary w-100" onclick="setExpression(event)"></td>
+            <td><input type="button" value="6" class="btn btn-primary w-100" onclick="setExpression(event)"></td>
+            <td><input type="button" value="*" class="btn btn-info w-100" onclick="setExpression(event)"></td>
+
+        </tr>
+        <tr>
+            <td><input type="button" value="1" class="btn btn-primary w-100"onclick="setExpression(event)" ></td>
+            <td><input type="button" value="2" class="btn btn-primary w-100" onclick="setExpression(event)"></td>
+            <td><input type="button" value="3" class="btn btn-primary w-100" onclick="setExpression(event)"></td>
+            <td><input type="button" value="-" class="btn btn-info w-100" onclick="setExpression(event)"></td>
+
+        </tr>
+        <tr>
+            <td ><input type="button" value="0"  class="btn btn-rounded btn-primary w-100" onclick="setExpression(event)"></td>
+            <td ><input type="button" value="00"  class="btn btn-rounded btn-primary w-100" onclick="setExpression(event)"></td>
+            <td ><input type="button" value="."  class="btn btn-rounded btn-primary w-100"  onclick="setExpression(event)"></td>
+            <td ><input type="button" value="+"  class="btn btn-rounded btn-info w-100" onclick="setExpression(event)"></td>
+        </tr>
+        <tr>
+            <td colspan="4"><input type="button" value="=" class="btn btn-rounded btn-success w-100"  onclick=" getResult()" ></td>
+        </tr>
+       </thead>
+
+        </table>
+
+       </div>
+         </div>
+     </div>
+
+    </body>
+</html>
